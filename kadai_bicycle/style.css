@@ -1,0 +1,158 @@
+body {
+    font-family: "Noto Sans JP", sans-serif;
+    color: #444444;
+    
+}
+
+.size {
+    max-width: 960px;
+    padding: 0 4%;
+    margin: 0 auto;
+}
+
+h2 {
+    margin: 80px auto 30px auto;
+    text-align: center;
+    font-weight: 600;
+    font-size: 35px;
+    text-decoration: 1px underline;
+    text-underline-offset: 15px;
+}
+
+p {
+    font-size: 14px;
+    font-weight: 400;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px auto;
+    align-items: center;
+    
+}
+
+h1 {
+    font-size: 1000;
+    background-color: #444444;
+    color: white; 
+    padding: 8px 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    
+}
+
+.nav {
+    font-size: 15px;
+}
+
+.img-main img {
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+}
+
+.about-box {
+    width: 100px;
+}
+
+.img-about {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: block;
+}
+
+.about-container {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-left: 160px;
+}
+
+.name {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+section h2 {
+    margin-bottom: 70px;
+}
+
+.bicycle-wrapper {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.bicycle-box {
+    width: 32%;
+    text-align: center;
+}
+
+.bicycle-box h3 {
+    text-align: center;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.bicycle-box p{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.bicycle-img {
+    width: 100%;
+}
+
+.footer p {
+    text-align: center;
+    font-size: 10px;
+    margin-top: 110px;
+    margin-bottom: 10px;
+}
+
+/* スマホ用デザイン */
+@media screen and (max-width: 600px) {
+
+ .img-main {
+    overflow: hidden;
+}  
+
+.img-main img {
+    transform: scale(1.3);
+    height: 600px; 
+    object-fit: cover;
+}
+
+
+.about-container {
+    display: block;
+    margin-left: 10px;
+}
+
+.about-box {
+    margin: 40px auto 15px auto;
+}
+
+/* .img-about {
+    margin: 60px auto 10px auto;
+}
+ */
+
+ .bicycle-wrapper {
+    flex-direction: column;
+    /* width: 100%; */
+ }
+
+ .bicycle-box {
+    width: 100%;
+    margin-bottom: 15px;
+ }
+
+}
